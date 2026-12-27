@@ -32,3 +32,8 @@ desktop.ini
 *.db-shm
 *.db-journal
 
+
+# Environment variables
+.env
+.env.*
+!.env.example

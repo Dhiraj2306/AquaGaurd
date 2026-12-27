@@ -7,9 +7,10 @@ textColor = "#0F2942"
 font = "sans serif"
 
 [server]
-headless = false
+headless = true
 enableCORS = false
 enableXsrfProtection = true
 
 [browser]
 gatherUsageStats = false
+
